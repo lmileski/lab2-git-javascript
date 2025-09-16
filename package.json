@@ -1,0 +1,13 @@
+{
+  "name": "lab2-git-javascript",
+  "version": "0.1.0",
+  "description": "A collection of JavaScript utility functions demonstrating Git workflows and Node.js module patterns.",
+    "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Luke Mileski",
+  "license": "MIT"
+}
