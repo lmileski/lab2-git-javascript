@@ -19,6 +19,14 @@ describe('Math Module', () => {
     it('should throw error when dividing by zero', () => {
       assert.throws(() => math.divide(10, 0), /Cannot divide by zero/);
     });
+
+    it('should throw error when adding strings', () => {
+        assert.throws(() => math.add("two", "five"), /Add numbers only/);
+    });
+
+    it('should calculate division correctly', () => {
+      assert.equal(math.divide(10, 2), 5);
+    });
   });
 
   describe('Advanced operations', () => {
@@ -41,6 +49,10 @@ describe('String Module', () => {
     it('should throw error for non-string input to reverse', () => {
       assert.throws(() => strings.reverse(123), /Input must be a string/);
     });
+
+    it('should capitalize correctly', () => {
+      assert.equal(strings.capitalize("hello"), "Hello");
+    });
   });
 });
 
@@ -53,6 +65,10 @@ describe('Array Module', () => {
 
     it('should throw error for empty array average', () => {
       assert.throws(() => arrays.average([]), /Input must be a non-empty array/);
+    });
+
+    it('should filter odd numbers correctly', () => {
+      assert.deepEqual(arrays.filterOdd([1, 2, 3, 4, 5]), [1, 3, 5]);
     });
   });
 });
